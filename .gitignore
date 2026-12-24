@@ -1,0 +1,40 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Database & local state
+*.db
+*.sqlite
+*.sqlite3
+
+# Models & generated data (keep .gitkeep)
+models/*.joblib
+models/*.pkl
+models/*.json
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+!models/.gitkeep
+
+# Logs & IDE
+*.log
+.vscode/
+.idea/
+.DS_Store
+
+# React Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Generated PDF reports
+reports/*.pdf
